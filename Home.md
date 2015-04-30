@@ -16,7 +16,7 @@ The role of each file and class should be summarised in a comment and also the c
 **Codes should never copy-pasted**. The common parts should be abstracted into a routine or class and then use it with appropriate parameters. Avoid duplicate instances of similar data or code and keep a definitive version in one place. You should involve yourself in creation of API reference guides from comments, automatic detection of unit tests through an annotation or a naming convention, generation of both PDF and HTML documentation from a single markup source and derivation of object classes.
 
 5. Check for Errors and Respond to Them:  
-The routines you create can come up with an error indication. Face it. A disk can fill up any time, your configuration file cannot be always there and your application will not always run with the required permissions.  
+The routines you create can come up with an error indication. 
 Good error-handling is a tough job but it makes the code longer and less readable. But if you ignore errors, then it will have a negative impact on your coding practices.
 
 6. Split Your Code into Short, Focused Units:  
