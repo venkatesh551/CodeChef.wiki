@@ -6,7 +6,7 @@ Welcome to the CodeChef wiki!
 Every programming language has a style guide to teach you how to name stuff, how to comment and all the do's and dont's.
 
 * Create Descriptive Names:  
-Use long descriptive names to understand what the code does. More importantly, think long and hard before you name something. There are some easy naming rules. Class and type names should be nouns while methods names should contain a verb.
+Use long descriptive names to understand what the code does. More importantly, think long and hard before you name something.
 
 * Comment and Document:  
 You have to start every routine you write with a comment outlining what the routine does. It includes parameters as well as possible errors and exceptions.  
