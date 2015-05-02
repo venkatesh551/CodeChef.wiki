@@ -10,7 +10,8 @@ Use long descriptive names to understand what the code does. More importantly, t
 
 * Comment and Document:  
 You have to start every routine you write with a comment outlining what the routine does. It includes parameters as well as possible errors and exceptions.  
-The role of each file and class should be summarised in a comment and also the contents of each class field along with the major steps of complex code. You can write the comments as you develop the code. Ensure that your code as a whole comes with a guide explaining what it does.
+_Comment Only What The Code Can't Say_
+
 
 * Don't Repeat Yourself (DRY):  
 **Codes should never copy-pasted**. The common parts should be abstracted into a routine or class and then use it with appropriate parameters. Avoid duplicate instances of similar data or code and keep a definitive version in one place. 
